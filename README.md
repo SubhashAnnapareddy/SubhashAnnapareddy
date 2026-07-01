@@ -4,8 +4,6 @@
 
 I'm a **Computer Science Engineering Graduate (2026)** passionate about **Python Full Stack Development**, **Artificial Intelligence**, and **Software Development**.
 
-Currently working as a **Python Full Stack Developer Intern at QSpiders**, where I build web applications, troubleshoot databases, and develop backend solutions using Django.
-
 I enjoy solving real-world problems through clean, scalable, and efficient software.
 
 ---
