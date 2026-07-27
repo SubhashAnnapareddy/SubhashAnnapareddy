@@ -20,6 +20,8 @@ I enjoy solving real-world problems through clean, scalable, and efficient softw
 ### Backend
 - Django
 - Django ORM
+- Django Authentication
+- Django Authorization
 - CRUD Operations
 
 ### Database
